@@ -12,7 +12,7 @@ const birthdayConfig = {
   /* ── Who is this for? ───────────────────────────────────────────────── */
   name: 'Ayat',                 // Used in the surprise card + footer
   birthYear: 2008,                     // Optional: shows "Turning 25". Set null to hide.
-  birthday: '2027-12-30',              // ⚠️ YOUR BIRTHDAY — format: YYYY-MM-DD
+  birthday: '2026-12-30',              // ⚠️ YOUR BIRTHDAY — format: YYYY-MM-DD
   profileImage: 'assets/images/profile.jpg', // Optional: used in the finale + footer. 1:1 ratio recommended.
 
   /* ── Hero words ─────────────────────────────────────────────────────── */
